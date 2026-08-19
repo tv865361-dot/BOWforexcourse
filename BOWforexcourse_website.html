@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOWforexcourse — Ahmed Courses</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Inter,Arial,sans-serif;
+      background:#07111f;
+      color:#fff;
+      line-height:1.6;
+    }
+    .nav{
+      position:sticky;top:0;z-index:10;
+      background:rgba(7,17,31,.92);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(255,255,255,.08);
+      padding:18px 6%;
+      display:flex;justify-content:space-between;align-items:center;
+    }
+    .brand{font-size:28px;font-weight:900;letter-spacing:.5px}
+    .brand span{color:#39e58c}
+    .nav a{color:#fff;text-decoration:none;margin-left:24px;font-weight:600}
+    .hero{
+      min-height:78vh;padding:90px 6%;
+      display:flex;align-items:center;justify-content:center;text-align:center;
+      background:
+        radial-gradient(circle at 20% 20%,rgba(57,229,140,.16),transparent 30%),
+        radial-gradient(circle at 80% 30%,rgba(70,120,255,.18),transparent 30%);
+    }
+    .hero-inner{max-width:900px}
+    .tag{
+      display:inline-block;padding:8px 16px;border:1px solid rgba(57,229,140,.35);
+      color:#39e58c;border-radius:999px;font-weight:800;margin-bottom:20px;
+    }
+    h1{font-size:clamp(44px,8vw,82px);line-height:1.02;margin-bottom:20px}
+    h1 span{color:#39e58c}
+    .hero p{font-size:20px;color:#c9d4e3;max-width:700px;margin:0 auto 30px}
+    .btn{
+      display:inline-block;text-decoration:none;background:#39e58c;color:#04120b;
+      padding:14px 24px;border-radius:12px;font-weight:900;
+      box-shadow:0 10px 30px rgba(57,229,140,.18);
+    }
+    section{padding:75px 6%}
+    .section-title{text-align:center;font-size:42px;margin-bottom:12px}
+    .section-sub{text-align:center;color:#9eabbc;margin-bottom:40px}
+    .courses{
+      max-width:1150px;margin:auto;display:grid;
+      grid-template-columns:repeat(3,1fr);gap:22px;
+    }
+    .card{
+      background:linear-gradient(180deg,#101e31,#0b1727);
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:22px;padding:30px;display:flex;flex-direction:column;
+      min-height:390px;transition:.25s;
+    }
+    .card:hover{transform:translateY(-7px);border-color:rgba(57,229,140,.45)}
+    .featured{border:2px solid #39e58c;transform:scale(1.02)}
+    .badge{color:#39e58c;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:1px}
+    .card h3{font-size:26px;margin:10px 0}
+    .price{font-size:42px;font-weight:900;margin:12px 0 18px}
+    .price small{font-size:16px;color:#9eabbc}
+    .features{list-style:none;color:#c4cfdd;margin-bottom:25px}
+    .features li{margin:9px 0}
+    .features li::before{content:"✓";color:#39e58c;font-weight:900;margin-right:9px}
+    .buy{margin-top:auto;text-align:center}
+    .contact{
+      background:#0d1a2b;text-align:center;border-top:1px solid rgba(255,255,255,.06);
+    }
+    .contact p{color:#b8c4d3;margin:10px 0 24px}
+    .number{font-size:28px;font-weight:900;color:#39e58c}
+    footer{padding:25px;text-align:center;color:#748398;font-size:14px}
+    @media(max-width:850px){
+      .courses{grid-template-columns:1fr}
+      .featured{transform:none}
+      .nav a{display:none}
+      .hero{min-height:70vh;padding-top:65px}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">ahmed<span>courses</span></div>
+    <div><a href="#courses">Courses</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="tag">BOWforexcourse</div>
+      <h1>Learn Forex. <span>Build Your Skills.</span></h1>
+      <p>
+        Welcome to BOWforexcourse — a practical learning platform designed to help
+        you understand forex trading concepts, strategies and risk management.
+      </p>
+      <a class="btn" href="#courses">View Courses</a>
+    </div>
+  </header>
+
+  <section id="courses">
+    <h2 class="section-title">Our Courses</h2>
+    <p class="section-sub">Choose the course that fits your learning goals.</p>
+
+    <div class="courses">
+      <article class="card">
+        <div class="badge">Starter</div>
+        <h3>Forex Starter Course</h3>
+        <div class="price">Rs 500</div>
+        <ul class="features">
+          <li>Forex fundamentals</li>
+          <li>Market basics</li>
+          <li>Beginner learning material</li>
+          <li>Risk-management introduction</li>
+        </ul>
+        <a class="btn buy" href="https://wa.me/923126462853?text=Hello%20Ahmed%20Courses%2C%20I%20want%20to%20buy%20the%20Forex%20Starter%20Course%20for%20Rs%20500." target="_blank">Buy on WhatsApp</a>
+      </article>
+
+      <article class="card featured">
+        <div class="badge">Most Popular</div>
+        <h3>Forex Pro Course</h3>
+        <div class="price">Rs 1,500</div>
+        <ul class="features">
+          <li>Technical-analysis concepts</li>
+          <li>Trading strategies</li>
+          <li>Chart-reading lessons</li>
+          <li>Risk-management concepts</li>
+        </ul>
+        <a class="btn buy" href="https://wa.me/923126462853?text=Hello%20Ahmed%20Courses%2C%20I%20want%20to%20buy%20the%20Forex%20Pro%20Course%20for%20Rs%201%2C500." target="_blank">Buy on WhatsApp</a>
+      </article>
+
+      <article class="card">
+        <div class="badge">Premium</div>
+        <h3>Forex Master Course</h3>
+        <div class="price">Rs 5,000</div>
+        <ul class="features">
+          <li>Advanced forex concepts</li>
+          <li>Advanced strategy lessons</li>
+          <li>Trading psychology</li>
+          <li>Risk and money-management concepts</li>
+        </ul>
+        <a class="btn buy" href="https://wa.me/923126462853?text=Hello%20Ahmed%20Courses%2C%20I%20want%20to%20buy%20the%20Forex%20Master%20Course%20for%20Rs%205%2C000." target="_blank">Buy on WhatsApp</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>For course details, enrollment and support, contact Ahmed Courses on WhatsApp.</p>
+    <div class="number">0312 6462853</div>
+    <br>
+    <a class="btn" href="https://wa.me/923126462853?text=Hello%20Ahmed%20Courses%2C%20I%20would%20like%20more%20information%20about%20the%20courses." target="_blank">Chat on WhatsApp</a>
+  </section>
+
+  <footer>
+    © 2026 ahmedcourses · BOWforexcourse
+  </footer>
+</body>
+</html>
